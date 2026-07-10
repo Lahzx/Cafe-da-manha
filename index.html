@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Café com Sabor Ojeda | Orçamentos de café da manhã</title>
+    <meta
+      name="description"
+      content="Site para orçamentos de café da manhã corporativo, eventos e datas especiais."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Café com Sabor Ojeda">
+        <img class="brand-logo" src="logo.png" alt="Logotipo Café com Sabor Ojeda" />
+        <span>Café com Sabor Ojeda</span>
+      </a>
+      <nav class="nav-links" aria-label="Menu principal">
+        <a href="#kits">Kits</a>
+        <a href="#orcamento">Orçamento</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="header-action" href="#orcamento">Pedir orçamento</a>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <div class="hero-copy">
+            <p class="eyebrow">Café da manhã para empresas e eventos</p>
+            <h1>Café com Sabor Ojeda</h1>
+            <p class="hero-text">
+              Montamos cafés da manhã completos, pontuais e bonitos para reuniões,
+              treinamentos, aniversários corporativos e recepções.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-button" href="#orcamento">Calcular orçamento</a>
+              <a class="secondary-button" href="#kits">Ver kits</a>
+            </div>
+          </div>
+
+          <form class="quote-panel" id="quoteForm" aria-label="Orçamento rápido">
+            <div class="panel-heading">
+              <span>Orçamento rápido</span>
+              <strong id="estimateTotal">Sob consulta</strong>
+            </div>
+
+            <label>
+              Pessoas
+              <input id="people" name="people" type="number" min="10" max="600" value="30" />
+            </label>
+
+            <label>
+              Kit
+              <select id="kit" name="kit">
+                <option value="essencial">Essencial - pães, frutas e café</option>
+                <option value="classico" selected>Clássico - doces, sucos e frios</option>
+                <option value="premium">Premium - mesa completa montada</option>
+              </select>
+            </label>
+
+            <label>
+              Serviço
+              <select id="service" name="service">
+                <option value="retirada">Retirada</option>
+                <option value="entrega" selected>Entrega</option>
+                <option value="montagem">Entrega + montagem</option>
+              </select>
+            </label>
+
+            <label>
+              Cidade ou bairro
+              <input id="location" name="location" type="text" placeholder="Ex.: Centro, São Paulo" />
+            </label>
+
+            <div class="addons" aria-label="Adicionais">
+              <label><input type="checkbox" value="suco" checked /> Sucos naturais</label>
+              <label><input type="checkbox" value="decoracao" /> Decoração da mesa</label>
+              <label><input type="checkbox" value="boloFesta" /> Bolo de festa decorado</label>
+            </div>
+
+            <label>
+              Peso do bolo em kg
+              <input id="cakeWeight" name="cakeWeight" type="number" min="1" max="20" step="0.5" value="2" />
+            </label>
+
+            <div class="quote-summary" aria-live="polite">
+              <span id="summaryText">Pedido para 30 pessoas.</span>
+              <button class="copy-button" type="button" id="copyQuote">Copiar pedido</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Diferenciais">
+        <span>Entrega programada</span>
+        <span>Cardápios sob medida</span>
+        <span>Nota fiscal para empresas</span>
+        <span>Montagem no local</span>
+      </section>
+
+      <section class="section" id="kits">
+        <div class="section-heading">
+          <p class="eyebrow">Kits de café da manhã</p>
+          <h2>Escolha o tamanho da experiência</h2>
+        </div>
+        <div class="kit-grid">
+          <article class="kit-card">
+            <img
+              src="img1.png.jpg"
+              alt="Mesa de café da manhã com frutas, pães e bebidas"
+            />
+            <div>
+              <h3>Essencial</h3>
+              <p>Pães frescos, manteiga, geleias, frutas da época, café e chá.</p>
+              <strong>Consulte o orçamento</strong>
+            </div>
+          </article>
+          <article class="kit-card featured">
+            <span class="kit-badge">Mais pedido</span>
+            <img
+              src="img2.png.jpg"
+              alt="Café da manhã servido com torradas e frutas"
+            />
+            <div>
+              <h3>Clássico</h3>
+              <p>Inclui itens do Essencial, frios, bolo caseiro, pão de queijo e sucos.</p>
+              <strong>Consulte o orçamento</strong>
+            </div>
+          </article>
+          <article class="kit-card">
+            <img
+              src="img3.png.jpg"
+              alt="Café da manhã completo com ovos, frutas, pães e bebidas"
+            />
+            <div>
+              <h3>Premium</h3>
+              <p>Mesa completa com montagem, descartáveis premium, decoração e reposição.</p>
+              <strong>Consulte o orçamento</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="quote-section" id="orcamento">
+        <div class="quote-copy">
+          <p class="eyebrow">Solicitação completa</p>
+          <h2>Transforme sua escolha em pedido</h2>
+          <p>
+            Depois de ajustar o cálculo acima, envie as informações principais para receber
+            disponibilidade, cardápio final e prazo de entrega.
+          </p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-row">
+            <span>Atendimento</span>
+            <strong>Segunda a sexta, 7h às 18h</strong>
+          </div>
+          <div class="contact-row">
+            <span>Pedidos</span>
+            <strong>Antecedência ideal de 48h</strong>
+          </div>
+          <div class="contact-row">
+            <span>WhatsApp</span>
+            <strong>(15) 98126-5719</strong>
+          </div>
+          <div class="contact-row">
+            <span>Instagram</span>
+            <strong>@cafe_com_sabor_ojeda</strong>
+          </div>
+          <div class="contact-row">
+            <span>E-mail</span>
+            <strong>elizeferreira@hotmail.com</strong>
+          </div>
+          <a class="primary-button full" id="whatsLink" href="#" target="_blank" rel="noreferrer">
+            Enviar pelo WhatsApp
+          </a>
+        </div>
+      </section>
+
+      <section class="section muted">
+        <div class="section-heading">
+          <p class="eyebrow">Para cada ocasião</p>
+          <h2>Cafés pensados para receber bem</h2>
+        </div>
+        <div class="occasion-grid">
+          <article>
+            <h3>Reuniões e treinamentos</h3>
+            <p>Mesas práticas, com reposição fácil e bebidas quentes para turnos longos.</p>
+          </article>
+          <article>
+            <h3>Datas comemorativas</h3>
+            <p>Composições mais bonitas, bolos, cartões e itens especiais para celebrar.</p>
+          </article>
+          <article>
+            <h3>Recepção de clientes</h3>
+            <p>Apresentação refinada, porções individuais e montagem alinhada ao ambiente.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contato">
+      <div>
+        <strong>Café com Sabor Ojeda</strong>
+        <p>Café da manhã sob encomenda para empresas, eventos e encontros especiais.</p>
+        <p>
+          WhatsApp: (15) 98126-5719 · Instagram: @cafe_com_sabor_ojeda ·
+          E-mail: elizeferreira@hotmail.com
+        </p>
+      </div>
+      <a href="#orcamento">Solicitar orçamento</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
